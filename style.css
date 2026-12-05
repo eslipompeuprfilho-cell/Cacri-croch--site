@@ -447,3 +447,26 @@ section{
         flex-direction: column;
     }
 }
+
+.cartao {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.cartao-img {
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 1;
+    z-index: 1;
+}
+
+.conteudo-cartao {
+    position: relative;
+    z-index: 2;
+}
